@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark Saver</title>
+    <link rel="stylesheet" href="Book.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <h1>Bookmark Saver</h1>
+      
+      <div class="input-container">
+        <input type="text" id="bookmark-name" placeholder="Bookmark Name" />
+        <input type="url" id="bookmark-url" placeholder="Bookmark URL" />
+        <button id="add-bookmark">Add Bookmark</button>
+    <div class="tools-container">
+        <input type="text" id="search-input" placeholder="Search bookmarks..." />
+        <select id="sort-select">
+            <option hidden value="az">----Select----</option>
+            <option value="az">Sort A → Z</option>
+            <option value="za">Sort Z → A</option>
+            <option value="new">Newest First</option>
+            <option value="old">Oldest First</option>
+        </select>
+    </div>
+      </div>
+
+      <ul id="bookmark-list">
+
+      </ul>
+      <button id="toggle-more" style="display:none; margin-top:10px; margin-left: 130px;">Show More ▼</button>
+
+    </div>
+
+
+
+    <script src="Book.js"></script>
+  </body>
+</html>
